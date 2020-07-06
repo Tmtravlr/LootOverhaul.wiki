@@ -72,7 +72,7 @@ This mod adds in a fair number of new loot conditions, ranging from biome to moo
 
 | Name | Description |
 | ---- | ----------- |
-| [lootoverhaul:biome](https://bitbucket.org/Tmtravlr/loot-overhaul/wiki/Loot%20Conditions%20-%20Biome) | Change loot based on biome |
+| [lootoverhaul:biome](https://github.com/Tmtravlr/LootOverhaul/wiki/Loot%20Conditions%20-%20Biome) | Change loot based on biome |
 | [lootoverhaul:biome_height](https://bitbucket.org/Tmtravlr/loot-overhaul/wiki/Loot%20Conditions%20-%20Biome%20Height) | Change loot based on biome height base and variation  |
 | [lootoverhaul:biome_humidity](https://bitbucket.org/Tmtravlr/loot-overhaul/wiki/Loot%20Conditions%20-%20Biome%20Humidity) | Change loot based on how humid a biome is |
 | [lootoverhaul:temperature](https://bitbucket.org/Tmtravlr/loot-overhaul/wiki/Loot%20Conditions%20-%20Temperature) | Change loot based on temperature |
