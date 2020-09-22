@@ -137,7 +137,7 @@ Example: Creating an area effect cloud with effects (assuming the item is lootov
  				"amplifier": 5,
  				"duration": 1
  			}
-         ],
+		],
 		"number_to_generate": 2,
 		"replace": "\"#GeneratedEffects\""
  	}
