@@ -27,7 +27,7 @@ Adds an instant health 5 effect
  	{
  		"function": "lootoverhaul:custom_potion_effects",
  		"potion": {
-         	"name": "minecraft:instant_health",
+         		"name": "minecraft:instant_health",
  			"amplifier": 4
  		}
  	}
@@ -43,15 +43,15 @@ Will add either a strength or swiftness effect to a potion for
  		"potion": [
  			{
  				"name": "minecraft:strength",
-         		"duration": 600,
-         		"hide_particles": true
-         	},
-         	{
+				"duration": 600,
+				"hide_particles": true
+			},
+         		{
  				"name": "minecraft:speed",
-         		"duration": 600,
-         		"hide_particles": true
-         	}
-         ]
+				"duration": 600,
+				"hide_particles": true
+			}
+		]
  	}
 ]
 ```
@@ -65,30 +65,30 @@ of potions from the list:
  			{
  				"name": "minecraft:wither",
         	 		"duration": {
-         			"min": 1000,
-         			"max": 3000
-         		}
+					"min": 1000,
+					"max": 3000
+				}
  			},
  			{
  				"name": "minecraft:poison",
         	 		"duration": {
-         			"min": 1000,
-         			"max": 3000
-         		}
+					"min": 1000,
+					"max": 3000
+				}
  			},
  			{
  				"name": "minecraft:hunger",
         	 		"duration": {
-         			"min": 1000,
-         			"max": 3000
-         		}
+					"min": 1000,
+					"max": 3000
+				}
  			},
  			{
  				"name": "minecraft:blindness",
         	 		"duration": {
-         			"min": 1000,
-         			"max": 3000
-         		}
+					"min": 1000,
+					"max": 3000
+				}
  			},
  			{
  				"name": "minecraft:instant_damage",
@@ -98,11 +98,11 @@ of potions from the list:
  					"max": 3
  				}
  			}
-         ],
-         "number_to_generate": {
-         	"min": 2,
-         	"max": 5
-         }
+		],
+		"number_to_generate": {
+			"min": 2,
+			"max": 5
+		}
  	}
 ]
 ```
@@ -111,26 +111,26 @@ try replacing the given string in the nbt tag with a potion effect tag.
 Example: Creating an area effect cloud with effects (assuming the item is lootoverhaul:loot_entity)
 ```json
 "functions": [
-		{
-			"function": "set_nbt",
-			"tag": "{EntityTag:{id:\"minecraft:area_effect_cloud\", Duration:40, RadiusPerTick:0.01, Effects:\"#GeneratedEffects\"}}"
-		},
- 	{
+	{
+		"function": "set_nbt",
+		"tag": "{EntityTag:{id:\"minecraft:area_effect_cloud\", Duration:40, RadiusPerTick:0.01, Effects:\"#GeneratedEffects\"}}"
+	},
+	{
  		"function": "lootoverhaul:custom_potion_effects",
  		"potion": [
  			{
  				"name": "minecraft:regeneration",
         	 		"duration": {
-         			"min": 60,
-         			"max": 200
-         		}
+					"min": 60,
+					"max": 200
+				}
  			},
  			{
  				"name": "minecraft:absorption",
         	 		"duration": {
-         			"min": 1200,
-         			"max": 4000
-         		}
+					"min": 1200,
+					"max": 4000
+				}
  			},
  			{
  				"name": "minecraft:saturation",
@@ -138,8 +138,8 @@ Example: Creating an area effect cloud with effects (assuming the item is lootov
  				"duration": 1
  			}
          ],
-         "number_to_generate": 2,
-         "replace": "\"#GeneratedEffects\""
+		"number_to_generate": 2,
+		"replace": "\"#GeneratedEffects\""
  	}
 ]
 ```
