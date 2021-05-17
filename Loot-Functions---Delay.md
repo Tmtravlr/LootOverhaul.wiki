@@ -19,7 +19,7 @@ Will delay the drop between 1 and 5 seconds (20 and 100 ticks)
 "functions": [
  	{
  		"function": "lootoverhaul:delay",
- 		"count": {
+ 		"delay": {
 			"min": 20,
 			"max": 100
 		},
